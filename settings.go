@@ -1,7 +1,5 @@
 package main
 
-const Version = "2.0.0-next"
-
 const Namespace = "lane"
 
 // Values of lanes.status-tone-scope.
